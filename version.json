@@ -1,0 +1,8 @@
+{
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "downloadUrl": "https://raw.githubusercontent.com/HazMat77/binge-free-tv/main/BingeFreeTV-1.0.1-universal.apk",
+  "downloadUrlArm64": "",
+  "downloadUrlArm32": "",
+  "releaseNotes": "New IPTV page in the menu. The channel list shows sooner and the TV guide loads faster."
+}
